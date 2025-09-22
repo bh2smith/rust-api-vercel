@@ -1,0 +1,15 @@
+[package]
+name = "rust-api-vercel"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1", features = ["macros"] }
+serde_json = { version = "1.0.106", features = ["raw_value"] }
+url = "2.4.1"
+vercel_runtime = "1.1.3"
+tracing = "0.1.41"
+
+[[bin]]
+name = "main"
+path = "api/main.rs"
